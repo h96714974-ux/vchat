@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+}
+
+.chat-box {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#messages {
+    height: 300px;
+    overflow-y: scroll;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+/* HEADER IMPROVE */
+#chatHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.chat-info{
+    display:flex;
+    align-items:center;
+}
+
+.chat-actions{
+    display:flex;
+    align-items:center;
+}
